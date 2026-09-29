@@ -42,7 +42,7 @@ export const Footer = async ({ footer, sitemapLink }: FooterProps) => {
 				<Link className={styles.link} href={sitemapLink.link}>
 					{sitemapLink.value}
 				</Link>
-				<Socials />
+				<Socials email={footer.email} />
 				<FooterMap />
 			</div>
 		</footer>

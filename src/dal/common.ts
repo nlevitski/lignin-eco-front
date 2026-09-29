@@ -232,7 +232,7 @@ export const STRAPI_URL =
 export class StrapiAPI {
 	private readonly defaultLocale = "en";
 	private readonly options: RequestInit = {
-		next: { revalidate: 3600 },
+		next: { revalidate: 300 },
 	};
 	private readonly baseURL = `${STRAPI_URL}/api/`;
 

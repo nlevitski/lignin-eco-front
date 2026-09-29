@@ -12,6 +12,9 @@ import ScrollTopButton from '@/components/scrollToTopButton/ScrollToTopButton';
 import { GoogleAnalytics } from '@next/third-parties/google';
 import Script from 'next/script';
 
+export const dynamic = 'error';
+export const revalidate = 300;
+
 export function generateStaticParams() {
 	return routing.locales.map((locale) => ({ locale }));
 }

@@ -1,4 +1,3 @@
-import { getLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import { StrapiAPI } from '@/dal/common';
 import { icons } from '@/lib/icons';
@@ -6,10 +5,11 @@ import { tildaSans } from '@/fonts/fonts';
 import styles from './not-found.module.css';
 import { Button } from '@/components/button/Button';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'error';
+export const revalidate = 300;
 
 export async function generateMetadata() {
-	const locale = await getLocale();
+	const locale = routing.defaultLocale;
 	const api = new StrapiAPI(locale);
 	const {
 		data: { seo },
@@ -52,7 +52,7 @@ export async function generateMetadata() {
 	};
 }
 export default async function NotFound() {
-	const locale = await getLocale();
+	const locale = routing.defaultLocale;
 	const api = new StrapiAPI(locale);
 	const {
 		data: { title, code, description, buttonValue },
