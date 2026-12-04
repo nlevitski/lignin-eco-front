@@ -56,6 +56,12 @@
       "pl": "Pl"
     }
   },
+  "heroVideo": {
+    "play": "Play",
+    "pause": "Pause",
+    "playLabel": "Play background video",
+    "pauseLabel": "Pause background video"
+  },
   "notFound": {
     "title": "Page not Found",
     "description": "Sorry, but such page does not exist."

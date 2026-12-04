@@ -46,7 +46,7 @@ export default async function Home({
 	return (
 		<div>
 			<main>
-				<Hero data={heroSectionData} />
+				<Hero data={heroSectionData} locale={locale} />
 				<Brief
 					key={firstArticle.id}
 					id={firstArticle.documentId}

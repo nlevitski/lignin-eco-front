@@ -195,3 +195,19 @@
     display: none;
   }
 }
+
+@media (min-width: 961px) and (prefers-reduced-motion: no-preference) {
+  body:has([data-hero-video]) .container:not(.container_sticky) {
+    position: relative;
+  }
+
+  body:has([data-hero-video-visible]) .container:not(.container_sticky) {
+    --foreground: #fff;
+    --background: #171717;
+    color: var(--foreground);
+
+    .navLink:hover::after {
+      background-color: currentColor;
+    }
+  }
+}

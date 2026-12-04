@@ -148,7 +148,8 @@ export type HeroSection = {
 	title: string;
 	subtitle: string;
 	buttonTargetDocumentId: string | null;
-	background: SingleMedia[];
+	background: SingleMedia[] | null;
+	heroVideo?: Pick<SingleMedia, "url" | "mime"> | null;
 };
 export type FooterSection = {
 	title: string;

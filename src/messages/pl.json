@@ -56,6 +56,12 @@
       "pl": "Pl"
     }
   },
+  "heroVideo": {
+    "play": "Odtwórz",
+    "pause": "Wstrzymaj",
+    "playLabel": "Odtwórz wideo w tle",
+    "pauseLabel": "Wstrzymaj wideo w tle"
+  },
   "notFound": {
     "title": "Strona nie istnieje",
     "description": "Przepraszamy, ale taka strona nie istnieje. Sprawdź ścieżkę."
